@@ -87,6 +87,18 @@ jobs:
           PENDING_SLUGS: ${{ steps.pending.outputs.slugs }}
         run: node scripts/write-post.mjs
 
+      # Writes the LinkedIn version of the new post (hook, key points, then a
+      # fixed call to action) into content/linkedin, which app/linkedin-feed.xml
+      # serves. Buffer or Zapier posts that feed to the company page. It fails
+      # the run rather than publish a version that is over LinkedIn's limit or
+      # states a figure the site does not.
+      - name: Write the LinkedIn version
+        if: steps.write.outputs.wrote == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          POST_MODEL: ${{ env.POST_MODEL }}
+        run: node scripts/write-linkedin.mjs
+
       # The build fails deliberately on missing or malformed frontmatter, so
       # this is the check that stops a broken post reaching the site.
       - name: Build the site
@@ -98,7 +110,7 @@ jobs:
         run: |
           git config user.name "Slate & Cove bot"
           git config user.email "noreply@anthropic.com"
-          git add content/blog content/TOPICS.md
+          git add content/blog content/linkedin content/TOPICS.md
           git commit -m "Add post: ${{ steps.write.outputs.title }}"
 
       - name: Publish directly
