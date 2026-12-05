@@ -105,6 +105,7 @@ this queue against what people are actually typing.
 
 ## Written
 
+- Furnishing a short let: what earns its money and what does not (`furnishing-a-short-let-what-earns-its-money-and-what-does-not.md`)
 - How cleaning between stays actually works (`how-cleaning-between-stays-actually-works.md`)
 - Self check-in: smart locks, key safes, and what guests expect (`self-check-in-smart-locks-key-safes-what-guests-expect.md`)
 - What safety certificates does a short let need? (`what-safety-certificates-does-a-short-let-need.md`)
