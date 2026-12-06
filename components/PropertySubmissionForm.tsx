@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@/components/Analytics";
 
 const ENDPOINT = "https://formspree.io/f/meaqvpjb";
 
@@ -105,6 +106,7 @@ export default function PropertySubmissionForm() {
       if (response.ok) {
         form.reset();
         setStatus("sent");
+        track("property_submitted", { with_photos: true });
         return;
       }
 
@@ -118,6 +120,7 @@ export default function PropertySubmissionForm() {
         if (retry.ok) {
           form.reset();
           setStatus("sent-no-images");
+          track("property_submitted", { with_photos: false });
           return;
         }
       }

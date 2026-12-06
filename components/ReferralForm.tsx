@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { CONTACT, REFERRAL } from "@/lib/content";
+import { track } from "@/components/Analytics";
 
 /**
  * The referral form.
@@ -32,6 +33,7 @@ export default function ReferralForm() {
       });
       if (!res.ok) throw new Error(String(res.status));
       setState("sent");
+      track("referral_submitted");
       form.reset();
     } catch {
       setState("error");

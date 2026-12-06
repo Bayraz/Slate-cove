@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@/components/Analytics";
 
 const ENDPOINT = "https://formspree.io/f/xjyvekyr";
 
@@ -32,6 +33,7 @@ export default function ContactForm() {
       if (response.ok) {
         form.reset();
         setStatus("sent");
+        track("contact_submitted");
       } else {
         setStatus("error");
       }

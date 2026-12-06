@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Analytics } from "@vercel/analytics/next";
+import Analytics from "@/components/Analytics";
 import { IBM_Plex_Mono, Instrument_Serif, Jost } from "next/font/google";
 import Header from "@/components/Header";
 import JsonLd from "@/components/JsonLd";
@@ -104,13 +104,9 @@ export default function RootLayout({
           <Footer />
           <MobileContactBar />
         </div>
-        {/* Page views, referrers and the paths people actually land on.
-            Until this went in, nothing on the site measured anything at all,
-            so no question about traffic or conversion had an answer.
-
-            It needs Web Analytics switched on for the project in the Vercel
-            dashboard as well: the script here is inert until it is, and the
-            API reports "Web Analytics not found". */}
+        {/* Pageviews, sources and the conversions that matter, through
+            PostHog. Inert until NEXT_PUBLIC_POSTHOG_KEY is set, so previews
+            and local builds write nothing into the real project. */}
         <Analytics />
       </body>
     </html>
