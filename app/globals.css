@@ -345,8 +345,8 @@ img { max-width: 100%; display: block; }
 
 /* Label in a narrow left rail, prose on the right. */
 .railed {
-  padding-top: 96px;
-  padding-bottom: 96px;
+  padding-top: 68px;
+  padding-bottom: 68px;
   display: grid;
   grid-template-columns: 340px 1fr;
   gap: 80px;
@@ -360,13 +360,13 @@ img { max-width: 100%; display: block; }
 
 /* Section header with a heading left and a standfirst right. */
 .stack {
-  padding-top: 96px;
-  padding-bottom: 96px;
+  padding-top: 68px;
+  padding-bottom: 68px;
   display: flex;
   flex-direction: column;
   gap: 64px;
 }
-.stack--tight { gap: 56px; }
+.stack--tight { gap: 40px; }
 
 .split-head {
   display: flex;
@@ -382,8 +382,8 @@ img { max-width: 100%; display: block; }
 
 /* Page hero shared by the four inner pages. */
 .page-head {
-  padding-top: 96px;
-  padding-bottom: 96px;
+  padding-top: 68px;
+  padding-bottom: 68px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 80px;
@@ -570,8 +570,8 @@ img { max-width: 100%; display: block; }
    -------------------------------------------------------------------------- */
 
 .cta-split {
-  padding-top: 104px;
-  padding-bottom: 104px;
+  padding-top: 76px;
+  padding-bottom: 76px;
   display: grid;
   grid-template-columns: 1.1fr 1fr;
   gap: 80px;
@@ -593,8 +593,8 @@ img { max-width: 100%; display: block; }
 }
 
 .cta-bar {
-  padding-top: 96px;
-  padding-bottom: 96px;
+  padding-top: 68px;
+  padding-bottom: 68px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -694,8 +694,8 @@ img { max-width: 100%; display: block; }
    -------------------------------------------------------------------------- */
 
 .plans {
-  padding-top: 80px;
-  padding-bottom: 80px;
+  padding-top: 60px;
+  padding-bottom: 60px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 56px;
@@ -794,8 +794,8 @@ img { max-width: 100%; display: block; }
 .plan-note { padding-bottom: 72px; }
 
 .exclusions {
-  padding-top: 88px;
-  padding-bottom: 88px;
+  padding-top: 64px;
+  padding-bottom: 64px;
   display: flex;
   flex-direction: column;
   gap: 48px;
@@ -847,8 +847,8 @@ img { max-width: 100%; display: block; }
 }
 
 .coverage {
-  padding-top: 88px;
-  padding-bottom: 88px;
+  padding-top: 64px;
+  padding-bottom: 64px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 80px;
@@ -867,8 +867,8 @@ img { max-width: 100%; display: block; }
    -------------------------------------------------------------------------- */
 
 .contact {
-  padding-top: 80px;
-  padding-bottom: 80px;
+  padding-top: 60px;
+  padding-bottom: 60px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
   gap: clamp(40px, 6vw, 96px);
@@ -993,7 +993,7 @@ img { max-width: 100%; display: block; }
 .footer a:hover { color: #FFFFFF; }
 
 .footer__top {
-  padding-top: 80px;
+  padding-top: 60px;
   padding-bottom: 40px;
   display: grid;
   grid-template-columns: 1.6fr repeat(4, 1fr);
@@ -1335,7 +1335,7 @@ html.js-reveal main > section.is-visible {
   .contact-bar__cta:hover { color: #FFFFFF; }
 
   /* Keep the bar clear of the footer's last line. */
-  .footer__bottom { padding-bottom: 104px; }
+  .footer__bottom { padding-bottom: 76px; }
 
   /* It must not sit over the full-screen menu. */
   body.nav-open .contact-bar { display: none; }
@@ -1818,8 +1818,8 @@ html.js-reveal main > section.is-visible {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  padding-top: 96px;
-  padding-bottom: 96px;
+  padding-top: 68px;
+  padding-bottom: 68px;
   max-width: 860px;
 }
 .post-head .lead { max-width: 700px; }
@@ -1900,8 +1900,8 @@ html.js-reveal main > section.is-visible {
 .submit {
   display: grid;
   gap: 64px;
-  padding-top: 96px;
-  padding-bottom: 96px;
+  padding-top: 68px;
+  padding-bottom: 68px;
   align-items: start;
 }
 @media (min-width: 960px) {
