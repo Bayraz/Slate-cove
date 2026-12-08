@@ -105,6 +105,7 @@ this queue against what people are actually typing.
 
 ## Written
 
+- What to do about a neighbour complaint (`what-to-do-about-a-neighbour-complaint.md`)
 - Furnishing a short let: what earns its money and what does not (`furnishing-a-short-let-what-earns-its-money-and-what-does-not.md`)
 - How cleaning between stays actually works (`how-cleaning-between-stays-actually-works.md`)
 - Self check-in: smart locks, key safes, and what guests expect (`self-check-in-smart-locks-key-safes-what-guests-expect.md`)
