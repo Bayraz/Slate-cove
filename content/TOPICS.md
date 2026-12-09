@@ -105,6 +105,7 @@ this queue against what people are actually typing.
 
 ## Written
 
+- Noise, parties and how house rules are actually enforced (`noise-parties-and-how-house-rules-are-actually-enforced.md`)
 - What to do about a neighbour complaint (`what-to-do-about-a-neighbour-complaint.md`)
 - Furnishing a short let: what earns its money and what does not (`furnishing-a-short-let-what-earns-its-money-and-what-does-not.md`)
 - How cleaning between stays actually works (`how-cleaning-between-stays-actually-works.md`)
