@@ -105,6 +105,7 @@ this queue against what people are actually typing.
 
 ## Written
 
+- How dynamic pricing works, and why a fixed nightly rate costs you money (`how-dynamic-pricing-works.md`)
 - Noise, parties and how house rules are actually enforced (`noise-parties-and-how-house-rules-are-actually-enforced.md`)
 - What to do about a neighbour complaint (`what-to-do-about-a-neighbour-complaint.md`)
 - Furnishing a short let: what earns its money and what does not (`furnishing-a-short-let-what-earns-its-money-and-what-does-not.md`)
