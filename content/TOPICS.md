@@ -105,6 +105,7 @@ this queue against what people are actually typing.
 
 ## Written
 
+- How to get consistent five-star reviews, and why the first ten matter more than the next hundred (`how-to-get-consistent-five-star-reviews.md`)
 - Airbnb, Booking.com, Vrbo or all three? (`airbnb-booking-vrbo-or-all-three.md`)
 - How dynamic pricing works, and why a fixed nightly rate costs you money (`how-dynamic-pricing-works.md`)
 - Noise, parties and how house rules are actually enforced (`noise-parties-and-how-house-rules-are-actually-enforced.md`)
