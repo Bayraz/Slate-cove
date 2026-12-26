@@ -105,6 +105,7 @@ this queue against what people are actually typing.
 
 ## Written
 
+- Corporate and medium-term lets: who books them, and why they suit a property that has used its 90 nights (`corporate-and-medium-term-lets-who-books-them.md`)
 - What photography actually changes about a listing (`what-photography-actually-changes-about-a-listing.md`)
 - London seasonality: when the money is made, and the months to plan for (`london-seasonality-when-the-money-is-made.md`)
 - How to get consistent five-star reviews, and why the first ten matter more than the next hundred (`how-to-get-consistent-five-star-reviews.md`)
