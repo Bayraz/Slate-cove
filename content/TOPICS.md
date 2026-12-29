@@ -105,6 +105,7 @@ this queue against what people are actually typing.
 
 ## Written
 
+- Serviced accommodation versus short let: the same thing, or not? (`serviced-accommodation-versus-short-let-the-same-thing-or-not.md`)
 - Corporate and medium-term lets: who books them, and why they suit a property that has used its 90 nights (`corporate-and-medium-term-lets-who-books-them.md`)
 - What photography actually changes about a listing (`what-photography-actually-changes-about-a-listing.md`)
 - London seasonality: when the money is made, and the months to plan for (`london-seasonality-when-the-money-is-made.md`)
